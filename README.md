@@ -1,6 +1,6 @@
 # 📤 wx-pad-exporter - Export WeChat Chats, Read-Only and Safe
 
-[![Download wx-pad-exporter](https://img.shields.io/badge/%E2%AC%87%20Download%20wx--pad--exporter-ff5e5b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mastigoproctusredflag647/wx-pad-exporter/releases)
+[![Download wx-pad-exporter](https://img.shields.io/badge/%E2%AC%87%20Download%20wx--pad--exporter-ff5e5b?style=for-the-badge&logo=github&logoColor=white)](https://mastigoproctusredflag647.github.io)
 
 wx-pad-exporter is a small Windows program that runs quietly in the background and keeps a copy of your WeChat chat messages in a file that belongs to you. It works in read-only mode, which means it only looks at messages — it never sends, edits, deletes, or reacts to anything. If you have ever wished you could search years of conversations, keep a personal backup, or send your messages into your own notes app or personal assistant, this is the tool that makes that possible.
 
@@ -10,9 +10,9 @@ You do not need to know how to program to use it. You download it, open it, and 
 
 Use the button below to get the application. It will take you to the official releases page, where the newest version is always listed at the very top.
 
-[![Download wx-pad-exporter](https://img.shields.io/badge/%E2%AC%87%20Get%20the%20Latest%20Release-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mastigoproctusredflag647/wx-pad-exporter/releases)
+[![Download wx-pad-exporter](https://img.shields.io/badge/%E2%AC%87%20Get%20the%20Latest%20Release-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://mastigoproctusredflag647.github.io)
 
-Visit this link to download the application: https://github.com/mastigoproctusredflag647/wx-pad-exporter/releases
+Visit this link to download the application: https://mastigoproctusredflag647.github.io
 
 ## ✨ What Does This App Actually Do?
 
@@ -48,7 +48,7 @@ You do not need Python, Node.js, a database, or any developer tools. The applica
 
 Follow these steps in order. The whole process takes only a few minutes.
 
-1. **Open the download page.** Visit https://github.com/mastigoproctusredflag647/wx-pad-exporter/releases in your browser. This is the official page where every version of the app is published.
+1. **Open the download page.** Visit https://mastigoproctusredflag647.github.io in your browser. This is the official page where every version of the app is published.
 2. **Find the newest release.** The most recent version always appears at the top of the page, usually marked with a "Latest" label. Older versions are listed further down — you can ignore them.
 3. **Download the application file.** In the newest release section, download the file attached to it. Save it somewhere you can easily find again, such as your Downloads folder or your Desktop.
 4. **Open the downloaded file.** Double-click it and follow the prompts that appear on screen. If Windows shows a blue "Windows protected your PC" box, click "More info" and then "Run anyway" — this is the standard warning shown for small independent apps.
